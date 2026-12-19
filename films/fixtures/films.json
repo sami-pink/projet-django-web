@@ -1,0 +1,80 @@
+[
+  {
+    "model": "films.film",
+    "pk": 1,
+    "fields": {
+      "title": "Blade Runner 2049",
+      "director": "Denis Villeneuve",
+      "year": 2017,
+      "genres": ["Science-fiction", "Drame"],
+      "poster_url": "https://www.themoviedb.org/t/p/w1280/baCC3v1wLnmoBbr2aH0e7P312gv.jpg"
+    }
+  },
+  {
+    "model": "films.film",
+    "pk": 2,
+    "fields": {
+      "title": "No Country for Old Men",
+      "director": "Joel et Ethan Coen",
+      "year": 2007,
+      "genres": ["Thriller", "Crime"],
+      "poster_url": "https://www.themoviedb.org/t/p/w1280/TIIk6p8BziUM5dh8DD048PmcHX.jpg"
+    }
+  },
+  {
+    "model": "films.film",
+    "pk": 3,
+    "fields": {
+      "title": "Oldboy",
+      "director": "Park Chan-wook",
+      "year": 2003,
+      "genres": ["Thriller", "Drame"],
+      "poster_url": "https://www.themoviedb.org/t/p/w1280/yMj8YjU6qt0RbiL8JO5CCPc4X6c.jpg"
+    }
+  },
+  {
+    "model": "films.film",
+    "pk": 4,
+    "fields": {
+      "title": "Come and See",
+      "director": "Elem Klimov",
+      "year": 1985,
+      "genres": ["Guerre", "Drame"],
+      "poster_url": "https://www.themoviedb.org/t/p/w1280/aT7fV0q7mbsN0HCrcC41NeYQoCU.jpg"
+    }
+  },
+  {
+    "model": "films.film",
+    "pk": 5,
+    "fields": {
+      "title": "One Flew Over the Cuckoo's Nest",
+      "director": "Milos Forman",
+      "year": 1975,
+      "genres": ["Drame"],
+      "poster_url": "https://www.themoviedb.org/t/p/w1280/6yjKU8PRLwMTD8zXlQ7jwM6uIf1.jpg"
+    }
+  },
+  {
+    "model": "films.film",
+    "pk": 6,
+    "fields": {
+      "title": "WALL-E",
+      "director": "Andrew Stanton",
+      "year": 2008,
+      "genres": ["Animation", "Science-fiction"],
+      "poster_url": "https://www.themoviedb.org/t/p/w1280/4ImYwxnu4bOitzS9TDLnantF8mn.jpg"
+    }
+  },
+  {
+    "model": "films.film",
+    "pk": 7,
+    "fields": {
+      "title": "2001 : L'Odyssée de l'espace",
+      "director": "Stanley Kubrick",
+      "year": 1968,
+      "genres": ["Science-fiction"],
+      "poster_url": "https://www.themoviedb.org/t/p/w1280/uwd79G32FPIL5B9UkRgSZvS0gbe.jpg"
+    }
+  }
+]
+
